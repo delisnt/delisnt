@@ -1,16 +1,24 @@
 <h1 align="center">Hi 👋, I'm Daniele De Lise</h1>
-<h3 align="center">A passionate Fullstack Web Developer from Naples, Italy</h3>
+<h3 align="center">Web developer from Naples, Italy</h3>
 
+I build web applications with React and TypeScript, from the interface to the database.
 
+### Projects
 
-I am a graduate from the italian bootcamp called Develhope!
-<h3 align="center"> I worked on several group projects with my team!</h3>
+- **todo-app**: a task manager with accounts and sync that keeps working when the server does not respond. React, TypeScript, Fastify, PostgreSQL. [Open the app](https://todo-app-delisnt.netlify.app/)
+- **[RAbuddy](https://github.com/delisnt/RAbuddy)**: a Windows overlay that shows RetroAchievements unlocks on top of the game. Tauri, Rust, React, TypeScript.
+- **[portfolio](https://github.com/delisnt/portfolio)**: my portfolio as a small Linux desktop in the browser, with windows, dock and wallpapers written in JavaScript, CSS and SVG, without libraries.
+
+### Background
+
+I graduated from Develhope, an Italian coding bootcamp, where I worked on these group projects with my team.
+
 This is a simple clone website aimed at practicing our styling and dom manipulation skills using only basic CSS, HTML and JavaScript
 https://github.com/Francesca-Bonato/Electonic-Arts-clone-project
 <br>
 <br>
 <br>
-This is our most ambitious project yet, it's a website meant for cycling enthusiast to discuss about cycling trails and bikes in general.
+Our most ambitious project there: a website meant for cycling enthusiast to discuss about cycling trails and bikes in general.
 We created it using React.js and its React-router-dom library, TailwindCSS, Figma for the design, NodeJs and Postgresql for database and backend.
 https://github.com/Francesca-Bonato/ByCycle-project
 
